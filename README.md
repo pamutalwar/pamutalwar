@@ -26,8 +26,6 @@ AI Variant — November 2024 – August 2025 | India
 ---
 
 ## EDUCATION
-
-- **Master of Computer Applications (MCA)** — Punyashlok Ahilyadevi Holkar Solapur University (2024–2026) | GPA: 7.2/10  
 - **Bachelor of Computer Applications (BCA)** — Sangameshwar College, Solapur (2021–2024) | 73.74%  
 - **Higher Secondary Certificate (Science)** — K.S.M Junior College (2020–2021) | 74.83%
 
